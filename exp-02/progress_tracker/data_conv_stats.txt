@@ -1,0 +1,119 @@
+============================================================
+Processing TRAIN split
+============================================================
+Loaded 87 images with 482 annotations
+Average annotations per image: 5.54
+Converting train: 100%|██████████████████| 87/87 [00:00<00:00, 4770.80it/s]
+
+TRAIN Split Summary:
+  Images processed: 87
+  Annotations written: 482
+  Avg annotations per image: 5.54
+
+============================================================
+Processing VAL split
+============================================================
+Loaded 14 images with 47 annotations
+Average annotations per image: 3.36
+Converting val: 100%|████████████████████| 14/14 [00:00<00:00, 5942.14it/s]
+
+VAL Split Summary:
+  Images processed: 14
+  Annotations written: 47
+  Avg annotations per image: 3.36
+
+============================================================
+Processing TEST split
+============================================================
+Loaded 25 images with 174 annotations
+Average annotations per image: 6.96
+Converting test: 100%|███████████████████| 25/25 [00:00<00:00, 4605.89it/s]
+
+TEST Split Summary:
+  Images processed: 25
+  Annotations written: 174
+  Avg annotations per image: 6.96
+
+Created data.yaml at: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/yolo_data/data.yaml
+
+============================================================
+CONVERSION COMPLETE
+============================================================
+
+TRAIN Split:
+
+============================================================
+DATASET STATISTICS
+============================================================
+
+Images: 87
+Annotations: 482
+
+Annotations per image:
+  Mean: 5.54
+  Min:  1
+  Max:  27
+
+Bounding Box Sizes (% of image):
+  Width:  14.89% ± 16.14%
+          [1.04% - 99.74%]
+  Height: 18.64% ± 18.74%
+          [1.18% - 100.00%]
+  Area:   5.47% ± 13.79%
+          [0.01% - 93.83%]
+============================================================
+
+
+VAL Split:
+
+============================================================
+DATASET STATISTICS
+============================================================
+
+Images: 14
+Annotations: 47
+
+Annotations per image:
+  Mean: 3.36
+  Min:  1
+  Max:  9
+
+Bounding Box Sizes (% of image):
+  Width:  18.00% ± 21.70%
+          [2.82% - 93.85%]
+  Height: 20.37% ± 23.34%
+          [3.68% - 99.83%]
+  Area:   8.33% ± 20.35%
+          [0.13% - 86.97%]
+============================================================
+
+
+TEST Split:
+
+============================================================
+DATASET STATISTICS
+============================================================
+
+Images: 25
+Annotations: 174
+
+Annotations per image:
+  Mean: 6.96
+  Min:  1
+  Max:  41
+
+Bounding Box Sizes (% of image):
+  Width:  11.29% ± 13.14%
+          [1.69% - 96.23%]
+  Height: 13.68% ± 15.13%
+          [1.56% - 98.15%]
+  Area:   3.33% ± 10.91%
+          [0.03% - 94.44%]
+============================================================
+
+
+YOLO dataset ready for training!
+Data location: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/yolo_data
+
+Next step: Run train_yolo.py to train the detector
+============================================================

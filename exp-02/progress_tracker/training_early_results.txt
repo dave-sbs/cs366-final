@@ -1,0 +1,78 @@
+0% ━━━━━━━━━━━━ 1/1 0.3it/s 4.0s
+                   all         14         47       0.18       0.17      0.084     0.0269
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     56/100      4.32G      1.427        1.6      1.426        123        640: 0% ──────────
+     56/100      4.32G      1.499      1.687       1.46        139        640: 17% ━━───────
+     56/100      4.32G      1.459      1.593      1.417        181        640: 33% ━━━━─────
+     56/100      5.32G      1.482      1.562      1.416        163        640: 50% ━━━━━━───
+     56/100      5.32G      1.497      1.527      1.422         98        640: 67% ━━━━━━━━─
+     56/100      5.28G      1.526      1.538      1.414         96        640: 83% ━━━━━━━━━
+     56/100      5.28G      1.526      1.538      1.414         96        640: 100% ━━━━━━━━
+     56/100      5.28G      1.526      1.538      1.414         96        640: 100% ━━━━━━━━━━━━ 6/6 0.4it/s 14.0s
+WARNING ⚠️ NMS time limit 2.700s exceeded
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 0.2it/s 4.1s
+                   all         14         47      0.324      0.191      0.159     0.0549
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     57/100      4.31G      1.361      1.572      1.354        128        640: 0% ──────────
+     57/100      4.33G      1.372      1.469      1.348        158        640: 17% ━━───────
+     57/100      4.32G      1.432      1.536      1.392        132        640: 33% ━━━━─────
+     57/100      5.38G      1.416      1.482      1.371        178        640: 50% ━━━━━━───
+     57/100      5.32G       1.44      1.489       1.38        176        640: 67% ━━━━━━━━─
+     57/100      5.29G      1.432       1.47      1.366         92        640: 83% ━━━━━━━━━
+     57/100      5.29G      1.432       1.47      1.366         92        640: 100% ━━━━━━━━
+     57/100      5.29G      1.432       1.47      1.366         92        640: 100% ━━━━━━━━━━━━ 6/6 0.6it/s 9.5s
+WARNING ⚠️ NMS time limit 2.700s exceeded
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 0.3it/s 4.0s
+                   all         14         47      0.387      0.234      0.196     0.0759
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     58/100      5.36G      1.487      1.432      1.348        179        640: 0% ──────────
+     58/100      5.38G      1.489      1.439      1.372        158        640: 17% ━━───────
+     58/100      5.32G      1.478      1.456      1.367        176        640: 33% ━━━━─────
+     58/100      5.32G      1.455       1.42      1.348        154        640: 50% ━━━━━━───
+     58/100      5.32G      1.446      1.418      1.341        144        640: 67% ━━━━━━━━─
+     58/100      5.26G       1.42      1.418      1.328         57        640: 83% ━━━━━━━━━
+     58/100      5.26G       1.42      1.418      1.328         57        640: 100% ━━━━━━━━
+     58/100      5.26G       1.42      1.418      1.328         57        640: 100% ━━━━━━━━━━━━ 6/6 0.5it/s 12.8s
+WARNING ⚠️ NMS time limit 2.700s exceeded
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 0.3it/s 4.0s
+                   all         14         47      0.308      0.213      0.179     0.0834
+EarlyStopping: Training stopped early as no improvement observed in last 20 epochs. Best results observed at epoch 38, best model saved as best.pt.
+To update EarlyStopping(patience=20) pass a new patience value, i.e. `patience=300` or use `patience=0` to disable EarlyStopping.
+
+58 epochs completed in 0.199 hours.
+Optimizer stripped from /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/weights/last.pt, 5.5MB
+Optimizer stripped from /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/weights/best.pt, 5.5MB
+
+Validating /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/weights/best.pt...
+Ultralytics 8.3.205 🚀 Python-3.13.4 torch-2.8.0 MPS (Apple M4)
+YOLO11n summary (fused): 100 layers, 2,582,347 parameters, 0 gradients, 6.3 GFLOPs
+WARNING ⚠️ NMS time limit 2.700s exceeded
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 1/1 0.1it/s 8.4s
+                   all         14         47      0.201      0.106      0.081      0.028
+Speed: 0.2ms preprocess, 111.3ms inference, 0.0ms loss, 216.4ms postprocess per image
+Results saved to /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1
+
+============================================================
+Training Complete!
+============================================================
+
+Results saved to: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1
+
+Best model weights: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/weights/best.pt
+Last model weights: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/weights/last.pt
+Training metrics: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/results.csv
+Confusion matrix: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/confusion_matrix.png
+Training curves: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/runs/detect/potato_early_blight_v1/results.png
+
+Final validation metrics:
+  mAP@0.5: 0.0810
+  mAP@0.5:0.95: 0.0280
+  Precision: 0.2005
+  Recall: 0.1064

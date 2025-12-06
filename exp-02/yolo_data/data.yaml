@@ -1,0 +1,14 @@
+path: /Users/daveboku/Desktop/Classes/CS366/final/exp-02/yolo_data
+train: train/images
+val: val/images
+test: test/images
+nc: 1
+names:
+- potato_early_blight
+metadata:
+  train_images: 87
+  val_images: 14
+  test_images: 25
+  train_annotations: 482
+  val_annotations: 47
+  test_annotations: 174
